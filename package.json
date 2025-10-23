@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@vercel/speed-insights": "latest",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"
